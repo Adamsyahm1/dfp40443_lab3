@@ -4,6 +4,6 @@
 return [
     'ali@example.com' => [
         'name' => 'Ali bin Abu',
-        'hash' => 'TAMPAL_HASH_DI_SINI',
+        'hash' => '$2y$10$uK2E2LBsD8haTNa0UJ7ssOuOFKeHWdIttGLZOkKjhy8n1/gcyj7wS',
     ],
 ];
