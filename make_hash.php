@@ -1,2 +1,2 @@
 <?php
-echo password_hash('Adamsyahmi11', PASSWORD_BCRYPT);
+echo password_hash('User123@', PASSWORD_BCRYPT);
